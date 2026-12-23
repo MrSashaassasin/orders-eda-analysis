@@ -36,11 +36,3 @@ orders-eda-analysis/
 ├── orders_eda.ipynb
 └── README.md
 ```
-
----
-
-## Автор
-
-| Имя | GitHub | Почта |
-| :--- | :--- | :--- |
-| **Малахов Александр Александрович** | [@MrSashaassasin](https://github.com/MrSashaassasin) | mrsashaassasin9@gmail.com |
